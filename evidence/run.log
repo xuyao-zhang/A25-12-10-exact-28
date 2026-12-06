@@ -1,0 +1,83 @@
+28 distinct words; all weights 10; pair distances {12: 318, 14: 48, 16: 12}
+verify_upper29.py
+Five-word types: 554 labeled, 13 up to permutation.
+30-word test: 18564 multisets, one survives support, zero survive frequency.
+Surviving block: (0, 2, 4, 4, 4, 3, 3, 2, 2, 1) ; scaled frequencies: [(223, 8), (243, 4), (268, 6), (348, 2), (403, 4), (528, 1)]
+Possible coordinate patterns: [(223, 223, 243, 243, 268, 528), (223, 243, 243, 268, 348, 403)]
+Six-word singular block: 1001 weight candidates; [(4, (1, 1, 1, 1, 3, 3)), (4, (1, 1, 1, 2, 2, 3)), (6, (1, 1, 2, 2, 4, 5))] all excluded in text.
+29-word case with five five-word blocks and four extra words: {'blocks': 351, 'square': 17406, 'support': 21, 'inconsistent': 21}
+exit 0
+
+verify_seven.py
+Primitive weights: 222919 ; full rank: 24 ; certificates verified: 22 ; survivors: [(4, (1, 1, 1, 1, 1, 2, 3)), (4, (1, 1, 1, 1, 2, 2, 2))]
+Five-word blocks: 4 counts: {'det': 5872, 'support': 18} exact separators used: 1
+Five-word blocks: 3 counts: {'det': 10513, 'support': 47} exact separators used: 0
+exit 0
+
+prep8.py
+exit 0
+
+Compile scan8
+scan8.cpp
+exit 0
+
+Run scan8
+1000 4377468 323545 3918 4517
+2000 10705987 516857 4436 5139
+3000 15422453 657144 4908 5717
+4000 18909258 721991 4984 5801
+5000 20688680 760275 5127 6000
+6000 22939618 843437 5407 6308
+7000 25981569 885705 5427 6329
+8000 26865557 896376 5436 6339
+9000 27405861 912181 5471 6374
+10000 28342851 921675 5472 6375
+11000 28382024 922224 5472 6375
+12000 28431808 925558 5473 6376
+DONE 12346 28431871 925563 5473 6376
+exit 0
+
+Compile restore
+restore.cpp
+exit 0
+
+Run restore
+cases 6376 squared-norm candidates 131262 covered 6828 parity survivors 191
+exit 0
+
+Compile simple8
+simple8.cpp
+exit 0
+
+Run simple8
+2 vertices: 2 simple graphs
+3 vertices: 4 simple graphs
+4 vertices: 11 simple graphs
+5 vertices: 34 simple graphs
+6 vertices: 156 simple graphs
+7 vertices: 1044 simple graphs
+8 vertices: 12346 simple graphs
+exit 0
+
+Compile modscan
+modscan.cpp
+exit 0
+
+Run modscan
+2000 graphs, 9300614 matrices
+4000 graphs, 15036666 matrices
+6000 graphs, 20393180 matrices
+8000 graphs, 24758957 matrices
+10000 graphs, 27883321 matrices
+12000 graphs, 28428048 matrices
+Independent modular scan: 28431871 matrices, 6376 candidate rows.
+exit 0
+
+Final component types and counts: {(1, 1, 7): 191}
+Independent ninth-word and canonical-set check
+Identical decorated-graph/type combinations up to relabeling: 2357
+Independent ninth-row test: {'norm_and_large_component': 65871, 'coverage': 4122} feasible size eight or nine: 0
+exit 0
+
+Replayed scan8.hits, modscan.hits and restore.hits equal the archived copies in evidence/.
+VERIFIED: A(25,12,10) = 28
